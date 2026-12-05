@@ -1,5 +1,5 @@
 
-/* Configurações globais do site */
+/* Configurações gerais do site */
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
@@ -10,10 +10,10 @@ body {
 }
 /* Estilo do Menu de Navegação */
 nav {
-    background-color: #2c3e50; /* Cor de fundo escura e moderna */
+    background-color: #2c3e50; /* Cor de fundo */
     padding: 15px 0;
     text-align: center;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra */
 }
 /* Estilo dos Links do Menu */
 nav a {
@@ -24,11 +24,11 @@ nav a {
     padding: 10px 20px;
     margin: 0 10px;
     border-radius: 4px;
-    transition: background-color 0.3s ease, color 0.3s ease; /* Animação suave */
+    transition: background-color 0.3s ease, color 0.3s ease; /* Animação */
 }
-/* Efeito ao passar o rato (Hover) nos links */
+/* Efeito ao passar o rato nos links */
 nav a:hover {
-    background-color: #3498db; /* Azul vibrante ao passar o rato */
+    background-color: #3498db; /* Azul ao passar o rato */
     color: #fff;
 }
 /* Estilo do Conteúdo Principal */
@@ -51,16 +51,16 @@ ul {
 li {
     margin-bottom: 10px;
 }
-/* Centralizar e ajustar a imagem da página inicial */
+/* Centra e ajusta a imagem da página inicial */
 .imagem-centro {
     display: flex;
     justify-content: center; /* Centra horizontalmente */
     margin-top: 30px;        /* Dá um espaço em relação ao texto superior */
 }
 .imagem-centro img {
-    max-width: 100%;         /* Garante que a imagem é responsiva e não sai da caixa */
+    max-width: 100%;         /* Garante que a imagem não sai da caixa */
     height: auto;
-    max-height: 350px;       /* Define uma altura máxima bonita para o ecrã */
+    max-height: 350px;       /* Define uma altura máxima para o ecrã */
     border-radius: 8px;      /* Arredonda ligeiramente os cantos da imagem */
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Adiciona uma sombra suave na imagem */
 }
